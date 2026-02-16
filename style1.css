@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: purple;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  background-color: darkmagenta;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 15px;
+}
+
+section {
+  background-color: white;
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid gray;
+}
+
+ul {
+  text-align: left;
+}
+
+input, textarea {
+  width: 90%;
+  padding: 8px;
+  border: 1px solid gray;
+}
+
+textarea {
+  height: 80px;
+}
+
+input[type="submit"], input[type="reset"] {
+  width: auto;
+  padding: 8px 15px;
+  background-color: purple;
+  color: white;
+  border: none;
+}
+
+footer {
+  background-color: purple;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
